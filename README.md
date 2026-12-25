@@ -9,6 +9,10 @@ I make two free apps:
 
 You keep the music playing and the film rolling. Thank you, it truly means a lot! ❤️
 
+### From any country
+
+<a href="https://buymeacoffee.com/amarsakore"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-worldwide-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=white" alt="Buy me a coffee, from any country"></a>
+
 ### From India, by UPI
 
 Scan a code with any UPI app.
