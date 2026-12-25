@@ -13,6 +13,10 @@ You keep the music playing and the film rolling. Thank you, it truly means a lot
 
 <a href="https://buymeacoffee.com/amarsakore"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-worldwide-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=white" alt="Buy me a coffee, from any country"></a>
 
+<a href="https://github.com/sponsors/amarsakore"><img src="https://img.shields.io/badge/GitHub%20Sponsors-opening%20soon-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors, opening soon"></a>
+
+GitHub Sponsors is waiting for GitHub's approval. Once it opens, you can support me by card, once or every month, with any amount you like.
+
 ### From India, by UPI
 
 Scan a code with any UPI app.
