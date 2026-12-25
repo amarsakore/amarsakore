@@ -5,6 +5,8 @@ I make two free apps:
 - 🎧 **[Amplura](https://github.com/amarsakore/Amplura)** gives every app on your Mac its own volume, and controls your earbuds from the menu bar.
 - 🎞️ **[Lumobo](https://github.com/amarsakore/lumobo)** gives your Android photos the look of real film.
 
+I also take care of 10 stray cats, who are the real bosses here. 🐾
+
 ## Support my work
 
 You keep the music playing and the film rolling. Thank you, it truly means a lot! ❤️
